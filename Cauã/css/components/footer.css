@@ -1,0 +1,55 @@
+footer {
+  background-color: var(--light-tertiary-color);
+}
+
+footer .footer__content {
+  text-align: center;
+  padding: 6rem 2rem 1rem;
+  max-width: 47rem;
+}
+
+footer .footer__content .footer__contact span {
+  display: block;
+  font-weight: 500;
+}
+
+footer .footer__form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 40rem;
+  margin: 0 auto;
+}
+
+footer .footer__form input,
+footer .footer__form textarea {
+  padding: 1rem;
+  border: 1px solid var(--gray);
+  border-radius: 0.5rem;
+  font-size: 1.6rem;
+  font-family: var(--font-family);
+  background-color: var(--white);
+  color: var(--text-color);
+}
+
+footer .footer__form textarea {
+  resize: vertical;
+  min-height: 10rem;
+}
+
+footer .footer__form button {
+  align-self: flex-start;
+}
+
+footer .footer__content ul li {
+  display: inline-block;
+}
+
+footer .footer__content ul a {
+  display: inline-block;
+  padding: 1rem;
+}
+
+footer .footer__content .footer__copyright {
+  font-size: 1.4rem;
+}
